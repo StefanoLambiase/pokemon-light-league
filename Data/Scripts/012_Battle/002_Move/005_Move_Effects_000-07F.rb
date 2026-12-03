@@ -32,13 +32,13 @@ end
 #===============================================================================
 class PokeBattle_Move_003 < PokeBattle_SleepMove
   def pbMoveFailed?(user,targets)
-    if NEWEST_BATTLE_MECHANICS && isConst?(@id,PBMoves,:DARKVOID)
-      if !user.isSpecies?(:DARKRAI) &&
-         !isConst?(user.effects[PBEffects::TransformSpecies],PBSpecies,:DARKRAI)
-        @battle.pbDisplay(_INTL("But {1} can't use the move!",user.pbThis))
-        return true
-      end
-    end
+    # if NEWEST_BATTLE_MECHANICS && isConst?(@id,PBMoves,:DARKVOID)
+    #   if !user.isSpecies?(:DARKRAI) &&
+    #      !isConst?(user.effects[PBEffects::TransformSpecies],PBSpecies,:DARKRAI)
+    #     @battle.pbDisplay(_INTL("But {1} can't use the move!",user.pbThis))
+    #     return true
+    #   end
+    # end
     return false
   end
 
