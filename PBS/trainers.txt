@@ -1754,52 +1754,52 @@ Pokemon = TYRANITAR,61
 # Bobbino (0 PS, 1 Att, 2 Dif, 3 AttSp, 4 DifSp, 5 Vel)
 #-------------------------------
 [BOBBINO,Bobbino,0]
-Pokemon = BLISSEY,44
-Pokemon = WIGGLYTUFF,45
-Pokemon = SLAKING,45
-Pokemon = WALREIN,46
-Pokemon = LICKILICKY,47
-Pokemon = SEISMITOAD,48
+Pokemon = BLISSEY,52
+Pokemon = WIGGLYTUFF,53
+Pokemon = SLAKING,53
+Pokemon = WALREIN,54
+Pokemon = LICKILICKY,55
+Pokemon = SEISMITOAD,56
 #-------------------------------
 [BOBBINO,Bobbino,1]
-Pokemon = MACHAMP,44
-Pokemon = CONKELDURR,45
-Pokemon = RHYPERIOR,45
-Pokemon = STARAPTOR,46
-Pokemon = KROOKODILE,47
-Pokemon = EMBOAR,48
+Pokemon = MACHAMP,52
+Pokemon = CONKELDURR,53
+Pokemon = RHYPERIOR,53
+Pokemon = STARAPTOR,54
+Pokemon = KROOKODILE,55
+Pokemon = EMBOAR,56
 #-------------------------------
 [BOBBINO,Bobbino,2]
-Pokemon = POLIWRATH,44
-Pokemon = GOLEM,45
-Pokemon = AGGRON,45
-Pokemon = METAGROSS,46
-Pokemon = KLINKLANG,47
-Pokemon = CHESNAUGHT,48
+Pokemon = POLIWRATH,52
+Pokemon = GOLEM,53
+Pokemon = AGGRON,53
+Pokemon = METAGROSS,54
+Pokemon = KLINKLANG,55
+Pokemon = CHESNAUGHT,56
 #-------------------------------
 [BOBBINO,Bobbino,3]
-Pokemon = ALAKAZAM,44
-Pokemon = GENGAR,45
-Pokemon = MAGNEZONE,45
-Pokemon = REUNICLUS,46
-Pokemon = VANILLUXE,47
-Pokemon = PORYGONZ,48
+Pokemon = ALAKAZAM,52
+Pokemon = GENGAR,53
+Pokemon = MAGNEZONE,53
+Pokemon = REUNICLUS,54
+Pokemon = VANILLUXE,55
+Pokemon = PORYGONZ,56
 #-------------------------------
 [BOBBINO,Bobbino,4]
-Pokemon = POLITOED,44
-Pokemon = SLOWKING,45
-Pokemon = BELLOSSOM,45
-Pokemon = GOTHITELLE,46
-Pokemon = FLORGES,47
-Pokemon = GOODRA,48
+Pokemon = POLITOED,52
+Pokemon = SLOWKING,53
+Pokemon = BELLOSSOM,53
+Pokemon = GOTHITELLE,54
+Pokemon = FLORGES,55
+Pokemon = GOODRA,56
 #-------------------------------
 [BOBBINO,Bobbino,5]
-Pokemon = PIDGEOT,44
-Pokemon = RAICHU,45
-Pokemon = CROBAT,45
-Pokemon = JUMPLUFF,46
-Pokemon = SCOLIPEDE,47
-Pokemon = TALONFLAME,48
+Pokemon = PIDGEOT,52
+Pokemon = RAICHU,53
+Pokemon = CROBAT,53
+Pokemon = JUMPLUFF,54
+Pokemon = SCOLIPEDE,55
+Pokemon = TALONFLAME,56
 #-------------------------------
 [DOTTRINA,Dottrina]
 Items = FULLRESTORE,FULLRESTORE
