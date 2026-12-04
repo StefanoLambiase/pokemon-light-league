@@ -1283,7 +1283,7 @@ def pbChangeNatureWithStardust
   item = :STARDUST
 
   unless $PokemonBag.pbHasItem?(item)
-    pbMessage("Ti serve una Polvostella!")
+    pbMessage("Ti serve una Polvere di stelle!")
     return false
   end
 
@@ -1315,7 +1315,7 @@ def pbChangeNatureWithStardust
   end
 
   unless pbConfirmMessage(
-    _INTL("Consumare una Polvostella per cambiare natura?")
+    _INTL("Consumare una Polvere di Stelle per cambiare natura?")
   )
     return false
   end
