@@ -1921,6 +1921,47 @@ Pokemon = WEAVILE,64
     IV = 31
 #-------------------------------
 #
+# Vecchietta del cimitero (quest dei monoliti) -------------------
+#
+#-------------------------------
+[VECCHIETTA,Concetta]
+Items = FULLRESTORE,FULLRESTORE
+Pokemon = SPIRITOMB,66
+    Item = LEFTOVERS
+    Moves = WILLOWISP,HEX,DARKPULSE,PAINSPLIT
+    Ability = 2
+    Nature = CALM
+    IV = 31
+    EV = 252,0,0,0,6,252
+Pokemon = DEOXYS,66
+    Form = 3
+    Item = FOCUSSASH
+    Moves = STEALTHROCK,SPIKES,TAUNT,PSYCHOBOOST
+    Nature = TIMID
+    IV = 31
+    EV = 6,0,0,252,252,0
+Pokemon = DEOXYS,67
+    Form = 2
+    Item = LEFTOVERS
+    Moves = RECOVER,TOXIC,NIGHTSHADE,KNOCKOFF
+    Nature = IMPISH
+    IV = 31
+    EV = 252,0,128,0,0,128
+Pokemon = DEOXYS,67
+    Form = 1
+    Item = LIFEORB
+    Moves = PSYCHOBOOST,SUPERPOWER,KNOCKOFF,EXTREMESPEED
+    Nature = NAIVE
+    IV = 31
+    EV = 0,252,0,6,252,0
+Pokemon = DEOXYS,68
+    Item = EXPERTBELT
+    Moves = PSYCHOBOOST,ICEBEAM,THUNDERBOLT,SUPERPOWER
+    Nature = HASTY
+    IV = 31
+    EV = 0,6,0,252,252,0
+#-------------------------------
+#
 # Campioni -------------------------------------------------------
 #
 #-------------------------------
