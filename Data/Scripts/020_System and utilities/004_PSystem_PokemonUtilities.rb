@@ -665,7 +665,7 @@ end
 def pbPPShop
   # Lista: [Specie, Prezzo, Livello]
   pool = [
-    [:ROTOM, 10000, 35],
+    [:LARVESTA, 10000, 35],
     [:PACHIRISU, 2500, 35],
     [:WHIMSICOTT, 5000, 35],
     [:WOBBUFFET, 2500, 35],
