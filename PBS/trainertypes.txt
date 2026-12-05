@@ -140,6 +140,7 @@
 127,BOBBINO,Personal Trainer,180,_bobbinoBattle,,,Male,255,
 128,GRARD,Tauro,180,_gerardoBattle,,,Male,255,
 129,DOTTRINA,Grande Personalità,180,_dottrinaBattle,,,Female,255,
+130,VECCHIETTA,Custode,180,,,,Female,255,
 
 
 
