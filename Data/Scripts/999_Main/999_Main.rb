@@ -1063,6 +1063,16 @@ module QuestModule
     :RewardString => "nil"
   }
 
+  Side_Giratina = {
+    :ID => "32",
+    :Name => "Il Signore del Mondo Distorto",
+    :QuestGiver => "Stefano, Campione",
+    :Stage1 => "Sconfiggi definitivamente Giratina.",
+    :Location1 => "Mondo Distorto",
+    :QuestDescription => "Trova Giratina nel portale del Monte Sjor e sconfiggilo una volta per tutte.",
+    :RewardString => "nil"
+  }
+
 end
 
 
