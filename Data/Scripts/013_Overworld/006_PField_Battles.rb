@@ -48,6 +48,8 @@ class PokemonTemp
     when "base";                   rules["base"]           = var
     when "outcome", "outcomevar";  rules["outcomeVar"]     = var
     when "nopartner";              rules["noPartner"]      = true
+    # Custom
+    when "noitems";                rules["noItems"]        = true
     else
       raise _INTL("Battle rule \"{1}\" does not exist.",rule)
     end
@@ -88,6 +90,9 @@ def pbPrepareBattle(battle)
   battle.canLose = battleRules["canLose"] if !battleRules["canLose"].nil?
   # Whether the player can choose to run from the battle (default: true)
   battle.canRun = battleRules["canRun"] if !battleRules["canRun"].nil?
+  # CUSTOM ------
+  battle.noItems = battleRules["noItems"]
+  # -------------
   # Whether wild Pokémon always try to run from battle (default: nil)
   battle.rules["alwaysflee"] = battleRules["roamerFlees"]
   # Whether Pokémon gain Exp/EVs from defeating/catching a Pokémon (default: true)

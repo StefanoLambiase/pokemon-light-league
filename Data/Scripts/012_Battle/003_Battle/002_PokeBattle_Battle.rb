@@ -83,6 +83,8 @@ class PokeBattle_Battle
   attr_reader   :endOfRound       # True during the end of round
   attr_accessor :moldBreaker      # True if Mold Breaker applies
   attr_reader   :struggle         # The Struggle move
+  # custom
+  attr_accessor :noItems          # True if items cannot be used
 
   include PokeBattle_BattleCommon
 
