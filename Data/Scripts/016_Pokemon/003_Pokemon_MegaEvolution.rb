@@ -108,3 +108,17 @@ MultipleForms.register(:KYOGRE,{
     next
   }
 })
+
+MultipleForms.register(:DIALGA,{
+  "getPrimalForm" => proc { |pkmn|
+    next 1 if pkmn.hasItem?(:ADAMANTCRYSTAL)
+    next
+  }
+})
+
+MultipleForms.register(:PALKIA,{
+  "getPrimalForm" => proc { |pkmn|
+    next 1 if pkmn.hasItem?(:LUSTROUSGLOBE)
+    next
+  }
+})

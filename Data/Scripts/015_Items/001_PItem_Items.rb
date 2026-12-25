@@ -204,6 +204,8 @@ def pbIsUnlosableItem?(item,species,ability)
                    :DRAGONMEMORY,
                    :DARKMEMORY,
                    :FAIRYMEMORY],
+     :DIALGA   => [:ADAMANTCRYSTAL],
+     :PALKIA   => [:LUSTROUSGLOBE],
      :GIRATINA => [:GRISEOUSORB],
      :GENESECT => [:BURNDRIVE,:CHILLDRIVE,:DOUSEDRIVE,:SHOCKDRIVE],
      :KYOGRE   => [:BLUEORB],

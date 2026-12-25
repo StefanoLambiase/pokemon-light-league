@@ -700,3 +700,6 @@
 672,MILOTICITE,Miloticite,Miloticite,1,0,"Una delle misteriose Megapietre. Se la tiene Milotic, in lotta può megaevolversi.",0,0,12,
 673,VOLCARONITE,Volcaronite,Volcaronite,1,0,"Una delle misteriose Megapietre. Se la tiene Volcarona, in lotta può megaevolversi.",0,0,12,
 674,HAXORUSITE,Haxorusite,Haxorusite,1,0,"Una delle misteriose Megapietre. Se la tiene Haxorus, in lotta può megaevolversi.",0,0,12,
+#--------------------------------
+675,ADAMANTCRYSTAL,Adamasferoide,Adamasferoidi,1,0,"Una grande gemma luminosa. Se la tiene Dialga, ne cambia la forma e potenzia le mosse Drago e Acciaio.",0,0,0,
+676,LUSTROUSGLOBE,Splendisferoide,Splendisferoidi,1,0,"Una grande sfera luminosa. Se la tiene Palkia, ne cambia la forma e potenzia le mosse Drago e Acqua.",0,0,0,
