@@ -710,14 +710,14 @@ ItemHandlers::UseInBattle.add(:GROUDONHELP,proc { |item,battler,battle|
 })
 
 ItemHandlers::BattleUseOnBattler.add(:RAYQUAZAHELP,proc { |item,battler,scene|
-  scene.pbCommonAnimation("rayquaza", battler)
+  scene.pbCommonAnimation("_rayquaza", battler)
   scene.pbAnimation(getConst(PBMoves,:REFLECT),battler,battler)
   battler.effects[PBEffects::AirlockBarrier] = 3
   scene.pbDisplay(_INTL("{1} è protetto dalle condizioni climatiche avverse!",battler.pbThis))
 })
 
 ItemHandlers::BattleUseOnBattler.add(:PALKIAHELP,proc { |item,battler,scene|
-  scene.pbCommonAnimation("palkia", battler)
+  scene.pbCommonAnimation("_palkia", battler)
   scene.pbAnimation(getConst(PBMoves,:LIGHTSCREEN),battler,battler)
   battler.pbRaiseStatStage(PBStats::DEFENSE,2,battler)
   battler.pbRaiseStatStage(PBStats::SPDEF,2,battler)

@@ -522,7 +522,7 @@ class PokeBattle_Battle
       next if b.fainted? || b.effects[PBEffects::AirlockBarrier]==0
       b.effects[PBEffects::AirlockBarrier] -= 1
       if b.effects[PBEffects::AirlockBarrier] == 0
-        pbCommonAnimation("rayquaza", b)
+        pbCommonAnimation("_rayquaza", b)
         pbDisplay(_INTL("{1} non è più protetto dalla condizioni climatiche avverse!",b.pbThis))
       end
     end

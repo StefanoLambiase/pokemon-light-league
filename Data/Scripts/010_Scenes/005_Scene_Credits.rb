@@ -49,7 +49,9 @@ class Scene_Credits
 #Start Editing
 CREDIT=<<_END_
 
-Your credits go here.
+Sprite delle Forme Originali:
+KingOfThe-X-Roads
+Smogon Sprite Project
 
 Your credits go here.
 
