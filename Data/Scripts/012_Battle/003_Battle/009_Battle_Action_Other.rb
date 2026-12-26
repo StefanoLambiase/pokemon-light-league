@@ -176,6 +176,8 @@ class PokeBattle_Battle
       pbCommonAnimation("PrimalKyogre",battler)
     elsif battler.isSpecies?(:GROUDON)
       pbCommonAnimation("PrimalGroudon",battler)
+    elsif battler.isSpecies?(:DIALGA) || battler.isSpecies?(:PALKIA)
+      pbAnimation(getConst(PBMoves,:MORNINGSUN),battler,battler)
     end
     battler.pokemon.makePrimal
     battler.form = battler.pokemon.form
@@ -187,6 +189,11 @@ class PokeBattle_Battle
     elsif battler.isSpecies?(:GROUDON)
       pbCommonAnimation("PrimalGroudon2",battler)
     end
-    pbDisplay(_INTL("{1}'s Primal Reversion!\nIt reverted to its primal form!",battler.pbThis))
+    if battler.isSpecies?(:DIALGA) || battler.isSpecies?(:PALKIA)
+      pbPlayCryPokemon(battler.pokemon)
+      pbDisplay(_INTL("{1} ha assunto la sua Forma Originale!",battler.pbThis))
+    else
+      pbDisplay(_INTL("{1}'s Primal Reversion!\nIt reverted to its primal form!",battler.pbThis))
+    end
   end
 end

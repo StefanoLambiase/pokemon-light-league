@@ -2945,6 +2945,18 @@ class PokeBattle_Move_0E7 < PokeBattle_Move
     user.effects[PBEffects::DestinyBond] = true
     @battle.pbDisplay(_INTL("{1} is hoping to take its attacker down with it!",user.pbThis))
   end
+
+  def pbEffectAgainstTarget(user,target)
+    if target.pbIsAncestralKyogre?()
+      @battle.pbDisplay(_INTL("L'unico destino che attende {1} è la disfatta.",user.pbThis))
+      previousBGM = $game_system.getPlayingBGM
+      $game_system.pbBGMFade()
+      @battle.pbCommonAnimation("_perishSkyfall")
+      $game_system.pbBGMPlay(previousBGM)
+      user.pbReduceHP(user.totalhp)
+      return
+    end
+  end
 end
 
 
