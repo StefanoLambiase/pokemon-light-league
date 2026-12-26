@@ -703,3 +703,4 @@
 #--------------------------------
 675,ADAMANTCRYSTAL,Adamasferoide,Adamasferoidi,1,0,"Una grande gemma luminosa. Se la tiene Dialga, ne cambia la forma e potenzia le mosse Drago e Acciaio.",0,0,0,
 676,LUSTROUSGLOBE,Splendisferoide,Splendisferoidi,1,0,"Una grande sfera luminosa. Se la tiene Palkia, ne cambia la forma e potenzia le mosse Drago e Acqua.",0,0,0,
+677,MECHACORE,Nucleo Mecha,Nuclei Mecha,1,0,"Un grande motore d'acciaio. Se lo tiene Kyogre, ne cambia la forma e potenzia le mosse Acqua e Acciaio.",0,0,0,

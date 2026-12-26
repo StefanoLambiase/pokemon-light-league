@@ -172,7 +172,10 @@ class PokeBattle_Battle
     battler = @battlers[idxBattler]
     return if !battler || !battler.pokemon
     return if !battler.hasPrimal? || battler.primal?
-    if battler.isSpecies?(:KYOGRE)
+    mecha = battler.isSpecies?(:KYOGRE) && battler.pokemon.hasItem?(:MECHACORE)
+    if mecha
+      pbAnimation(getConst(PBMoves,:CHARGE),battler,battler)
+    elsif battler.isSpecies?(:KYOGRE)
       pbCommonAnimation("PrimalKyogre",battler)
     elsif battler.isSpecies?(:GROUDON)
       pbCommonAnimation("PrimalGroudon",battler)
@@ -184,7 +187,7 @@ class PokeBattle_Battle
     battler.pbUpdate(true)
     @scene.pbChangePokemon(battler,battler.pokemon)
     @scene.pbRefreshOne(idxBattler)
-    if battler.isSpecies?(:KYOGRE)
+    if battler.isSpecies?(:KYOGRE) && !mecha
       pbCommonAnimation("PrimalKyogre2",battler)
     elsif battler.isSpecies?(:GROUDON)
       pbCommonAnimation("PrimalGroudon2",battler)
@@ -192,6 +195,9 @@ class PokeBattle_Battle
     if battler.isSpecies?(:DIALGA) || battler.isSpecies?(:PALKIA)
       pbPlayCryPokemon(battler.pokemon)
       pbDisplay(_INTL("{1} ha assunto la sua Forma Originale!",battler.pbThis))
+    elsif mecha
+      pbPlayCryPokemon(battler.pokemon)
+      pbDisplay(_INTL("{1} è diventato Mecha Kyogre!",battler.pbThis))
     else
       pbDisplay(_INTL("{1}'s Primal Reversion!\nIt reverted to its primal form!",battler.pbThis))
     end

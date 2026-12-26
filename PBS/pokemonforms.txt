@@ -1928,3 +1928,13 @@ Weight = 660.0
 BattlerEnemyX = -2
 BattlerEnemyY = 11
 #-------------------------------
+[KYOGRE,6]
+FormName = Mecha Kyogre
+Type1 = WATER
+Type2 = STEEL
+BaseStats = 100,100,140,90,180,160
+Abilities = PRIMORDIALSEA
+HiddenAbility = PRIMORDIALSEA
+Height = 9.8
+Weight = 999.9
+#-------------------------------

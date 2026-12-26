@@ -105,20 +105,21 @@ MultipleForms.register(:GROUDON,{
 MultipleForms.register(:KYOGRE,{
   "getPrimalForm" => proc { |pkmn|
     next 1 if pkmn.hasItem?(:BLUEORB)
+    next 6 if isConst?(pkmn.item,PBItems,:MECHACORE)
     next
   }
 })
 
 MultipleForms.register(:DIALGA,{
   "getPrimalForm" => proc { |pkmn|
-    next 1 if pkmn.hasItem?(:ADAMANTCRYSTAL)
+    next 1 if isConst?(pkmn.item,PBItems,:ADAMANTCRYSTAL)
     next
   }
 })
 
 MultipleForms.register(:PALKIA,{
   "getPrimalForm" => proc { |pkmn|
-    next 1 if pkmn.hasItem?(:LUSTROUSGLOBE)
+    next 1 if isConst?(pkmn.item,PBItems,:LUSTROUSGLOBE)
     next
   }
 })

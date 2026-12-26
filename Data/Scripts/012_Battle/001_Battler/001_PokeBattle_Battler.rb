@@ -709,7 +709,7 @@ class PokeBattle_Battler
   # Custom
   #=============================================================================
   def pbIsAncestralKyogre?
-    if @species == PBSpecies::KYOGRE and @form > 1
+    if @species == PBSpecies::KYOGRE and @form.between?(2,5)
       return true
     else
       return false

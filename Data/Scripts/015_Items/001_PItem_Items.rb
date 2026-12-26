@@ -208,7 +208,7 @@ def pbIsUnlosableItem?(item,species,ability)
      :PALKIA   => [:LUSTROUSGLOBE],
      :GIRATINA => [:GRISEOUSORB],
      :GENESECT => [:BURNDRIVE,:CHILLDRIVE,:DOUSEDRIVE,:SHOCKDRIVE],
-     :KYOGRE   => [:BLUEORB],
+     :KYOGRE   => [:BLUEORB,:MECHACORE],
      :GROUDON  => [:REDORB]
   }
   combos.each do |comboSpecies, items|

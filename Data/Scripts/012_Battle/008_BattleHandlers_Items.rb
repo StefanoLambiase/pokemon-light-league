@@ -630,6 +630,15 @@ BattleHandlers::DamageCalcUserItem.add(:LUSTROUSORB,
 BattleHandlers::DamageCalcUserItem.copy(:ADAMANTORB,:ADAMANTCRYSTAL)
 BattleHandlers::DamageCalcUserItem.copy(:LUSTROUSORB,:LUSTROUSGLOBE)
 
+BattleHandlers::DamageCalcUserItem.add(:MECHACORE,
+  proc { |item,user,target,move,mults,baseDmg,type|
+    if user.isSpecies?(:KYOGRE) &&
+       (isConst?(type,PBTypes,:WATER) || isConst?(type,PBTypes,:STEEL))
+      mults[BASE_DMG_MULT] *= 1.2
+    end
+  }
+)
+
 BattleHandlers::DamageCalcUserItem.add(:MAGNET,
   proc { |item,user,target,move,mults,baseDmg,type|
     mults[BASE_DMG_MULT] *= 1.2 if isConst?(type,PBTypes,:ELECTRIC)
