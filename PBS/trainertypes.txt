@@ -125,7 +125,7 @@
 115,ALFONSO,Superquattro,180,_AlfonsoElite4Ost,_VictoryLega,,Male,255,
 116,PETRAGLIA,Superquattro,180,_PetragliaElite4Ost,_VictoryLega,,Male,255,
 117,SAMUELE,Superquattro,180,_SamueleElite4Ost,_VictoryLega,,Male,255,
-118,STEFANO,Campione,180,_StefanoChampionBattleOst,_VictoryCampion,,Male,255,
+118,STEFANO,Campione,180,_StefanoChampionBattleOst,_VictoryChampion,,Male,255,
 #------------Others-----------------
 119,PP,Contrabbandiere,180,,,,Male,255,
 120,GRANDEPERSONALITA,Grande Personalità,180,_GiovanniBattleOst,,,Male,255,
@@ -141,6 +141,7 @@
 128,GRARD,Tauro,180,_gerardoBattle,,,Male,255,
 129,DOTTRINA,Grande Personalità,180,_dottrinaBattle,,,Female,255,
 130,VECCHIETTA,Custode,180,,,,Female,255,
+131,JACOPO,Superquattro,180,_PetragliaElite4Ost,_VictoryLega,,Male,255,
 
 
 

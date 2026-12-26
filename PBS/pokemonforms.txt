@@ -1912,3 +1912,15 @@ BaseStats = 105,135,125,40,75,70
 Abilities = ROCKHEAD
 HiddenAbility = ROCKHEAD
 #-------------------------------
+[DIALGA,1]
+FormName = Origin Forme
+BaseStats = 100,100,120,90,150,120
+Height = 7.0
+Weight = 850.0
+#-------------------------------
+[PALKIA,1]
+FormName = Origin Forme
+BaseStats = 90,100,100,120,150,120
+Height = 6.3
+Weight = 660.0
+#-------------------------------
