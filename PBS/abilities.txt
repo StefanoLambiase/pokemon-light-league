@@ -239,3 +239,4 @@
 234,SKYFALL,Skyfall,"Genera una pioggia di bombe d'acqua."
 235,OVERCLOCK,Overclock,"Surriscalda la CPU ma aumenta la velocità"
 236,FLAMESWORD,Flame Sword,"Rispedisce indietro le mosse tipo Fuoco."
+237,SHARPNESS,Affilama,"Potenzia le mosse che tagliano, come Fendifoglia."

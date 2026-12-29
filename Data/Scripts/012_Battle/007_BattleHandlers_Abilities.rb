@@ -1120,6 +1120,22 @@ BattleHandlers::DamageCalcUserAbility.add(:WATERBUBBLE,
   }
 )
 
+#-------------------------------
+# CUSTOM ABILITIES
+#-------------------------------
+# Affilama: +50% alle mosse che tagliano
+BattleHandlers::DamageCalcUserAbility.add(:SHARPNESS,
+  proc { |ability,user,target,move,mults,baseDmg,type|
+    slicing = [:AERIALACE,:AIRCUTTER,:AIRSLASH,:CROSSPOISON,:CUT,:DRAGONCLAW,
+               :FURYCUTTER,:LEAFBLADE,:NIGHTSLASH,:PSYCHOCUT,:RAZORLEAF,
+               :RAZORSHELL,:SACREDSWORD,:SECRETSWORD,:SHADOWCLAW,:SLASH,
+               :SOLARBLADE,:XSCISSOR]
+    if slicing.any? { |m| isConst?(move.id,PBMoves,m) }
+      mults[BASE_DMG_MULT] *= 1.5
+    end
+  }
+)
+
 #===============================================================================
 # DamageCalcUserAllyAbility handlers
 #===============================================================================

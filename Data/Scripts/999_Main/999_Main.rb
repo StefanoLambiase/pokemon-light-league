@@ -949,6 +949,8 @@ module QuestModule
     :QuestGiver => "Vecchietta del cimitero",
     :Stage1 => "Placa gli spiriti.",
     :Location1 => "???",
+    :Stage2 => "Batti il Campione e torna da lei.",
+    :Location2 => "Lega della Luce",
     :QuestDescription => "Sei monoliti marroni sono disseminati nella Regione. Trovali e placa i bollenti spiriti dei Pokémon alieni.",
     :RewardString => "nil"
   }

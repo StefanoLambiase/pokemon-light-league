@@ -1203,6 +1203,24 @@ ItemHandlers::UseOnPokemon.add(:CROMOCOMETA,proc { |item,pkmn,scene|
   next true
 })
 
+# Cerotto abilità: dà al pokémon la sua abilità nascosta
+ItemHandlers::UseOnPokemon.add(:ABILITYPATCH,proc { |item,pkmn,scene|
+  hidden = pkmn.getAbilityList.find { |a| a[1]>=2 }
+  if !hidden || hidden[0]==pkmn.ability
+    scene.pbDisplay(_INTL("It won't have any effect."))
+    next false
+  end
+  if scene.pbConfirm(_INTL("Vuoi cambiare l'abilità di {1} in {2}?",
+     pkmn.name,PBAbilities.getName(hidden[0])))
+    pkmn.setAbility(hidden[1])
+    scene.pbRefresh
+    scene.pbDisplay(_INTL("Ora l'abilità di {1} è {2}!",pkmn.name,
+       PBAbilities.getName(pkmn.ability)))
+    next true
+  end
+  next false
+})
+
 ItemHandlers::UseFromBag.add(:OCCHIALIINFRAROSSI,proc{|item|
   darkness = $PokemonTemp.darknessSprite
   next false if !darkness || darkness.disposed?

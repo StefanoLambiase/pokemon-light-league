@@ -1332,6 +1332,54 @@ def pbChangeNatureWithStardust
   return true
 end
 
+# Negozio della competizione, ogni oggetto costa 200 piastrine
+def pbCompetitionShop
+  price = 200
+
+  items = [
+    [:MASTERBALL, "Master Ball"],
+    [:CROMOCOMETA, "Cromocometa"],
+    [:ABILITYPATCH, "Cerotto abilità"]
+  ]
+  vitamins = [
+    [:SUPERPSSU, "Super PS-Su"],
+    [:SUPERPROTEINA, "Super Proteina"],
+    [:SUPERFERRO, "Super Ferro"],
+    [:SUPERCALCIO, "Super Calcio"],
+    [:SUPERZINCO, "Super Zinco"],
+    [:SUPERCARBURANTE, "Super Carburante"]
+  ]
+
+  choice = pbMessage(
+    _INTL("\\jBenvenuto al negozio speciale della competizione. Desideri acquistare qualcosa in cambio di piastrine? (200 piastrine)"),
+    items.map { |i| i[1] } + ["Super-Vitamine", "Esci"],
+    -1
+  )
+
+  if choice == items.length
+    items = vitamins
+    choice = pbMessage(
+      _INTL("\\jQuale vitamina desideri?"),
+      items.map { |i| i[1] } + ["Esci"],
+      -1
+    )
+  end
+
+  return false if choice < 0 || choice >= items.length
+
+  if $PokemonBag.pbQuantity(:PIASTRINA) < price
+    pbMessage("Non hai abbastanza piastrine per quello.")
+    return false
+  end
+
+  return false unless pbReceiveItem(items[choice][0])
+
+  $PokemonBag.pbDeleteItem(:PIASTRINA, price)
+  pbMessage("Buona competizione.")
+
+  return true
+end
+
 def pbSelectStarter
   starters = [
     [:VENUSAUR, "Venusaur"],
