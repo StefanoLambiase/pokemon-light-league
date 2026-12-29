@@ -1058,3 +1058,41 @@ Cave
     LUNATONE,52,53
     AERODACTYL,53
     AERODACTYL,53
+#-------------------------------
+231 # Sotto l'Isola del Drago
+25,10,10
+Land
+    SKRELP,45,47
+    TENTACRUEL,45,47
+    SKRELP,45,47
+    RELICANTH,45,47
+    LANTURN,45,47
+    LANTURN,45,47
+    RELICANTH,45,47
+    RELICANTH,45,47
+    DHELMISE,46,47
+    DHELMISE,46,47
+    DHELMISE,47
+    DHELMISE,47
+#-------------------------------
+232 # Antro del Vulcano
+25,10,10
+Water
+    SEADRA,45,47
+    GYARADOS,45,47
+    DRAGONAIR,47
+    KINGDRA,47
+    KINGDRA,47
+OldRod
+    MAGIKARP,43,45
+    MAGIKARP,43,45
+GoodRod
+    HORSEA,43,45
+    SKRELP,43,45
+    SKRELP,43,45
+SuperRod
+    SEADRA,45,47
+    GYARADOS,45,47
+    DRAGONAIR,46,47
+    KINGDRA,47
+    KINGDRA,47

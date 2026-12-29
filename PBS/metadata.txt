@@ -858,8 +858,10 @@ ShowArea = true
 #-------------------------------
 [231]
 # Sotto l'Isola del Drago
+BattleBack = underwater
 Bicycle = false
 Outdoor = false
+Environment = Underwater
 ShowArea = false
 #-------------------------------
 [232]
