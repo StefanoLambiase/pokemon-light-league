@@ -53,13 +53,56 @@ Sprite delle Forme Originali:
 KingOfThe-X-Roads
 Smogon Sprite Project
 
-Your credits go here.
+Game Director:
+Alfonso Cavallo
+Stefano Lambiase
 
-Your credits go here.
+Production:
+Alfonso Cavallo
+Stefano Lambiase
 
-Your credits go here.
+Game Design:
+Alfonso Cavallo
+Stefano Lambiase
 
-Your credits go here.
+Story & Writing:
+Alfonso Cavallo
+Stefano Lambiase
+
+Programming:
+Alfonso Cavallo
+
+Art Direction, Graphics & Sprites:
+Alfonso Cavallo
+
+Level Design:
+Alfonso Cavallo
+Stefano Lambiase
+
+Mapping
+Alfonso Cavallo
+
+Wild Encounters
+Stefano Lambiase
+
+Battles and Game Balance
+Stefano Lambiase
+
+Music:
+Youtube
+
+Alpha Testing:
+Alfonso Cavallo
+Stefano Lambiase
+Sergio Alfinito
+Giovanni Taiani
+
+Beta Testing:
+Alfonso Cavallo
+Sergio Alfinito
+Federica Dottrina
+
+<Refer to Alfonso Cavallo and Stefano Lambiase for missing credits>
 
 {INSERTS_PLUGIN_CREDITS_DO_NOT_REMOVE}
 "Pokémon Essentials" was created by:
@@ -94,6 +137,8 @@ Affiliated with Game Freak
 This is a non-profit fan-made game.
 No copyright infringements intended.
 Please support the official games!
+
+Thank you for playing.
 
 _END_
 #Stop Editing

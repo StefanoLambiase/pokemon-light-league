@@ -813,7 +813,7 @@ def pbPokemonMart(stock,speech=nil,cantsell=false)
   commands[cmdSell = commands.length] = _INTL("Sell") if !cantsell
   commands[cmdQuit = commands.length] = _INTL("Quit")
   cmd = pbMessage(
-     speech ? speech : _INTL("Welcome! How may I serve you?"),
+     speech ? speech : _INTL("\\rCosa vuoi acquistare?"),
      commands,cmdQuit+1)
   loop do
     if cmdBuy>=0 && cmd==cmdBuy
@@ -825,10 +825,10 @@ def pbPokemonMart(stock,speech=nil,cantsell=false)
       screen = PokemonMartScreen.new(scene,stock)
       screen.pbSellScreen
     else
-      pbMessage(_INTL("Please come again!"))
+      pbMessage(_INTL("\\rArrivederci"))
       break
     end
-    cmd = pbMessage(_INTL("Is there anything else I can help you with?"),
+    cmd = pbMessage(_INTL("\\rVuoi acquistare altro?"),
        commands,cmdQuit+1)
   end
   $game_temp.clear_mart_prices
