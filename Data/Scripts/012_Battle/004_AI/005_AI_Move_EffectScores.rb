@@ -3074,6 +3074,8 @@ class PokeBattle_AI
       score += 10000 if move.pp == move.totalpp
     when "FFE"
       score += 10000 if move.pp == move.totalpp
+      # Fallisce se l'avversario non ha riserve
+      score = 0 if !@battle.pbCanChooseNonActive?(target.index)
     end
     return score
   end

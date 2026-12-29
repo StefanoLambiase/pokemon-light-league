@@ -150,9 +150,10 @@ class PokeBattle_AI
       end
       next if checkedItem
     end
+    lega = pbLega?(idxBattler)
     # Prioritise using a HP restoration item
     if usableHPItems.length>0 && (battler.hp<=battler.totalhp/4 ||
-       (battler.hp<=battler.totalhp/2 && pbAIRandom(100)<30))
+       (battler.hp<=battler.totalhp/2 && (lega || pbAIRandom(100)<30)))
       usableHPItems.sort! { |a,b| (a[1]==b[1]) ? a[2]<=>b[2] : a[1]<=>b[1] }
       prevItem = nil
       usableHPItems.each do |i|
@@ -162,7 +163,9 @@ class PokeBattle_AI
       return prevItem[0],idxTarget
     end
     # Next prioritise using a status-curing item
-    if usableStatusItems.length>0 && pbAIRandom(100)<40
+    # La Lega cura solo sonno e congelamento, per non sprecare le Ricariche Totali
+    bloccato = (battler.status==PBStatuses::SLEEP || battler.status==PBStatuses::FROZEN)
+    if usableStatusItems.length>0 && ((lega) ? bloccato : pbAIRandom(100)<40)
       usableStatusItems.sort! { |a,b| a[1]<=>b[1] }
       return usableStatusItems[0][0],idxTarget
     end

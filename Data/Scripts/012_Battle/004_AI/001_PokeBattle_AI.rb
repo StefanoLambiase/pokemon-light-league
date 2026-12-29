@@ -57,9 +57,39 @@ class PokeBattle_AI
   end
 
   #=============================================================================
+  # Lega
+  #=============================================================================
+  # Mosse da usare sempre appena entrano in campo
+  PRIME_MOSSE = {
+    :BLAZIKEN => :PROTECT
+  }
+
+  # Chi ha LEGA in fondo alla riga in trainertypes.txt
+  def pbLega?(idxBattler)
+    return false if @battle.wildBattle?
+    return @battle.pbGetOwnerFromBattlerIndex(idxBattler).hasSkillCode("LEGA")
+  end
+
+  def pbUsaPrimaMossa?(idxBattler)
+    battler = @battle.battlers[idxBattler]
+    return false if battler.turnCount>0 || !pbLega?(idxBattler)
+    PRIME_MOSSE.each do |specie,mossa|
+      next if !battler.isSpecies?(specie)
+      battler.eachMoveWithIndex do |m,i|
+        next if !isConst?(m.id,PBMoves,mossa)
+        next if !@battle.pbCanChooseMove?(idxBattler,i,false)
+        @battle.pbRegisterMegaEvolution(idxBattler) if pbEnemyShouldMegaEvolve?(idxBattler)
+        return @battle.pbRegisterMove(idxBattler,i,false)
+      end
+    end
+    return false
+  end
+
+  #=============================================================================
   # Choose an action
   #=============================================================================
   def pbDefaultChooseEnemyCommand(idxBattler)
+    return if pbUsaPrimaMossa?(idxBattler)
     return if pbEnemyShouldUseItem?(idxBattler)
     return if pbEnemyShouldWithdraw?(idxBattler)
     return if @battle.pbAutoFightMenu(idxBattler)
