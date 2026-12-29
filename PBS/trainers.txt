@@ -2510,7 +2510,7 @@ Pokemon = DIALGA,77
     IV = 31
     EV = 6,0,0,252,252,0
 #-------------------------------
-[ALFONSO,Alfonso,1]
+[ALFONSOFF,Alfonso]
 Items = FULLRESTORE,FULLRESTORE
 Pokemon = GLACEON,100
     Item = CHOICESPECS
@@ -2556,7 +2556,7 @@ Pokemon = KYOGRE,100
     IV = 31
     EV = 252,0,6,0,252,0
 #-------------------------------
-[SANDMAN,Sandman,1]
+[SANDMANFF,Sandman]
 Items = FULLRESTORE,FULLRESTORE
 Pokemon = NECROZMA,100
     Item = ASSAULTVEST
@@ -2601,7 +2601,7 @@ Pokemon = MISSINGNO,100
     IV = 31
     EV = 6,252,0,252,0,0
 #-------------------------------
-[JACOPO,Jacopino]
+[PETRAGLIAFF,Jacopino]
 Items = FULLRESTORE,FULLRESTORE
 Pokemon = SMEARGLE,100
     Item = FOCUSSASH
@@ -2646,7 +2646,7 @@ Pokemon = MAGEARNA,100
     IV = 31
     EV = 252,0,0,6,252,0
 #-------------------------------
-[SAMUELE,Samuele,1]
+[SAMUELEFF,Samuele]
 Items = FULLRESTORE,FULLRESTORE
 Pokemon = DIOSHEDINJA,100
     Item = LIFEORB

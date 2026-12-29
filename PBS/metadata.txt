@@ -498,6 +498,7 @@ ShowArea = true
 BattleBack = grass
 Bicycle = true
 Outdoor = true
+Environment = Grass
 ShowArea = true
 #-------------------------------
 [108]
@@ -562,6 +563,15 @@ BattleBack = city
 Bicycle = true
 Outdoor = true
 Environment = Grass
+ShowArea = true
+#-------------------------------
+[167]
+# Grotta dei guardiani
+SnapEdges = false
+BattleBack = cave1
+Bicycle = true
+Outdoor = false
+Environment = Rock
 ShowArea = true
 #-------------------------------
 [168]

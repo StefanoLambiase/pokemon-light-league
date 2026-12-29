@@ -20224,7 +20224,7 @@ Seed Bomb
 Semebomba
 266
 Giga Drain
-Gigassorbimento Gigassorb
+Gigassorbimento
 267
 Horn Leech
 Legnicorno

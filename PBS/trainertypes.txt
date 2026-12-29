@@ -140,8 +140,12 @@
 127,BOBBINO,Personal Trainer,180,_bobbinoBattle,,,Male,255,
 128,GRARD,Tauro,180,_gerardoBattle,,,Male,255,
 129,DOTTRINA,Grande Personalità,180,_dottrinaBattle,,,Female,255,
-130,VECCHIETTA,Custode,180,,,,Female,255,
-131,JACOPO,Superquattro,180,_PetragliaElite4Ost,_VictoryLega,,Male,255,
+130,SANDMANFF,Superquattro,180,_SandmanElite4Ost,_VictoryLega,,Male,255,
+131,ALFONSOFF,Superquattro,180,_AlfonsoElite4Ost,_VictoryLega,,Male,255,
+132,PETRAGLIAFF,Superquattro,180,_PetragliaElite4Ost,_VictoryLega,,Male,255,
+133,SAMUELEFF,Superquattro,180,_SamueleElite4Ost,_VictoryLega,,Male,255,
+# ------- Quest Vecchietta----
+134,VECCHIETTA,Custode,180,,,,Female,255,
 
 
 
