@@ -86,7 +86,6 @@ class PokeBattle_Battle
       case curWeather
       when PBWeather::Sandstorm
         next if !b.takesSandstormDamage?
-        next if b.effects[PBEffects::AirlockBarrier] > 0
         pbDisplay(_INTL("{1} is buffeted by the sandstorm!",b.pbThis))
         @scene.pbDamageAnimation(b)
         b.pbReduceHP(b.totalhp/16,false)
@@ -94,7 +93,6 @@ class PokeBattle_Battle
         b.pbFaint if b.fainted?
       when PBWeather::Hail
         next if !b.takesHailDamage?
-        next if b.effects[PBEffects::AirlockBarrier] > 0
         pbDisplay(_INTL("{1} is buffeted by the hail!",b.pbThis))
         @scene.pbDamageAnimation(b)
         b.pbReduceHP(b.totalhp/16,false)

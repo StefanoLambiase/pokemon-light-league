@@ -1215,10 +1215,7 @@ def pbSamuradaChoose()
   screen.pbStartScene(_INTL("Quale pokémon dovrebbe tagliare la lastra?"),false)
   ret = false
   chosen = screen.pbChoosePokemon
-  if chosen<0
-    screen.pbEndScene
-    return false
-  end
+  break if chosen<0
   pokemon = $Trainer.party[chosen]
   if pokemon.egg?
     pbMessage(_INTL("Un uovo non è adatto.")) { screen.pbUpdate }
@@ -1242,10 +1239,7 @@ def pbPorygonChoose()
   screen.pbStartScene(_INTL("Quale pokémon vuoi mostrare alla bimba?"),false)
   ret = false
   chosen = screen.pbChoosePokemon
-  if chosen<0
-    screen.pbEndScene
-    return false
-  end
+  break if chosen<0
   pokemon = $Trainer.party[chosen]
   if pokemon.egg?
     pbMessage(_INTL("Un uovo non è quello che cercava.")) { screen.pbUpdate }
@@ -1269,10 +1263,7 @@ def pbSlowkingChoose()
   screen.pbStartScene(_INTL("Quale pokémon vuoi mostrare a Slowking?"),false)
   ret = false
   chosen = screen.pbChoosePokemon
-  if chosen<0
-    screen.pbEndScene
-    return false
-  end
+  break if chosen<0
   pokemon = $Trainer.party[chosen]
   if pokemon.egg?
     pbMessage(_INTL("Un uovo non è quello che cercava.")) { screen.pbUpdate }

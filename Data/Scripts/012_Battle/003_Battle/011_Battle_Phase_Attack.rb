@@ -39,7 +39,9 @@ class PokeBattle_Battle
       end
       # Use Pursuit
       @choices[b.index][3] = idxSwitcher   # Change Pursuit's target
-      b.pbProcessTurn(@choices[b.index],false)
+      if b.pbProcessTurn(@choices[b.index],false)
+        b.effects[PBEffects::Pursuit] = true
+      end
       break if @decision>0 || @battlers[idxSwitcher].fainted?
     end
     @switching = false

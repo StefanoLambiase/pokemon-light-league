@@ -174,7 +174,7 @@ class PokeBattle_Move_10A < PokeBattle_Move
   def pbEffectGeneral(user)
     if user.pbOpposingSide.effects[PBEffects::LightScreen]>0
       user.pbOpposingSide.effects[PBEffects::LightScreen] = 0
-      @battle.pbDisplay(_INTL("{1}'s Light Screen wore off!",user.pbOpposingTeam))
+      @battle.pbDisplayP(_INTL("{1}'s Light Screen wore off!",user.pbOpposingTeam))
     end
     if user.pbOpposingSide.effects[PBEffects::Reflect]>0
       user.pbOpposingSide.effects[PBEffects::Reflect] = 0
@@ -836,7 +836,7 @@ class PokeBattle_Move_11E < PokeBattle_Move
     # Target is already maximally Quashed and will move last anyway
     highestQuash = 0
     @battle.battlers.each do |b|
-      next if !b || b.effects[PBEffects::Quash]<=highestQuash
+      next if b.effects[PBEffects::Quash]<=highestQuash
       highestQuash = b.effects[PBEffects::Quash]
     end
     if highestQuash>0 && target.effects[PBEffects::Quash]==highestQuash
@@ -854,7 +854,7 @@ class PokeBattle_Move_11E < PokeBattle_Move
   def pbEffectAgainstTarget(user,target)
     highestQuash = 0
     @battle.battlers.each do |b|
-      next if !b || b.effects[PBEffects::Quash]<=highestQuash
+      next if b.effects[PBEffects::Quash]<=highestQuash
       highestQuash = b.effects[PBEffects::Quash]
     end
     target.effects[PBEffects::Quash]    = highestQuash+1

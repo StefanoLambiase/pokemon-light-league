@@ -2517,8 +2517,7 @@ class PokeBattle_Move_0D6 < PokeBattle_HealingMove
     return (user.totalhp/2.0).round
   end
 
-  def pbEffectGeneral(user)
-    super
+  def pbEffectAfterAllHits(user,target)
     user.effects[PBEffects::Roost] = true
   end
 end
@@ -3822,9 +3821,8 @@ class PokeBattle_Move_FFE < PokeBattle_Move
       newPkmn = @battle.pbGetReplacementPokemonIndex(b.index,true)   # Random
       next if newPkmn<0
       @battle.scene.pbAnimation(getConst(PBMoves,:DETECT),user,targets[0])
-      oldName = b.pbThis
       @battle.pbRecallAndReplace(b.index, newPkmn, true)
-      @battle.pbDisplay(_INTL("{1} viene teletrasportato via da Palkia!",oldName))
+      @battle.pbDisplay(_INTL("{1} viene teletrasportato via da Palkia!",b.pbThis))
       @battle.pbClearChoice(b.index)   # Replacement Pokémon does nothing this round
       switchedBattlers.push(b.index)
       roarSwitched.push(b.index)
@@ -3850,7 +3848,7 @@ class PokeBattle_Move_FFF < PokeBattle_Move
   def pbCalcTypeMod(moveType, user, target)
     if target.pbHasType?(:FAIRY) 
       @battle.pbDisplay(_INTL("Il tempo non si sottomette alle logiche di efficacia di tipo."))
-      return 8
+      return 4 
     end
     return super
   end

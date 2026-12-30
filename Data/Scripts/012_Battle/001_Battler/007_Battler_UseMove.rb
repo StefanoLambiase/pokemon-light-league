@@ -184,11 +184,7 @@ class PokeBattle_Battler
     end
     # Labels the move being used as "move"
     move = choice[2]
-    if !move || move.id==0   # if move was not chosen somehow
-      pbCancelMoves
-      pbEndTurn(choice)
-      return
-    end
+    return if !move || move.id==0   # if move was not chosen somehow
     # Try to use the move (inc. disobedience)
     @lastMoveFailed = false
     if !pbTryUseMove(choice,move,specialUsage,skipAccuracyCheck)
@@ -204,11 +200,7 @@ class PokeBattle_Battler
       return
     end
     move = choice[2]   # In case disobedience changed the move to be used
-    if !move || move.id==0   # if move was not chosen somehow
-      pbCancelMoves
-      pbEndTurn(choice)
-      return
-    end
+    return if !move || move.id==0   # if move was not chosen somehow
     # Subtract PP
     if !specialUsage
       if !pbReducePP(move)

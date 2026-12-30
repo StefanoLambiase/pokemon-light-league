@@ -723,17 +723,6 @@ def pbSurf
   return false
 end
 
-# Returns whether the player can jump onto the water tile they are facing (there
-# may be a railing or something else in the way).
-def pbCanStartSurfing?
-  coords = $MapFactory.getFacingCoords($game_player.x,$game_player.y,$game_player.direction)
-  oldSurfing = $PokemonGlobal.surfing
-  $PokemonGlobal.surfing = true
-  ret = $game_player.passable?(coords[0],coords[1],0)
-  $PokemonGlobal.surfing = oldSurfing
-  return ret
-end
-
 def pbStartSurfing
   pbCancelVehicles
   $PokemonEncounters.clearStepCount
@@ -782,7 +771,6 @@ Events.onAction += proc { |_sender,_e|
   next if pbGetMetadata($game_map.map_id,MetadataBicycleAlways)
   next if !PBTerrain.isSurfable?(pbFacingTerrainTag)
   next if !$game_map.passable?($game_player.x,$game_player.y,$game_player.direction,$game_player)
-  next if !pbCanStartSurfing?
   pbSurf
 }
 
@@ -801,8 +789,7 @@ HiddenMoveHandlers::CanUseMove.add(:SURF,proc { |move,pkmn,showmsg|
     next false
   end
   if !PBTerrain.isSurfable?(pbFacingTerrainTag) ||
-     !$game_map.passable?($game_player.x,$game_player.y,$game_player.direction,$game_player) ||
-     !pbCanStartSurfing?
+     !$game_map.passable?($game_player.x,$game_player.y,$game_player.direction,$game_player)
     pbMessage(_INTL("No surfing here!")) if showmsg
     next false
   end

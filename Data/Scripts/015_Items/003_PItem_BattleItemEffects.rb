@@ -692,6 +692,9 @@ ItemHandlers::BattleUseOnBattler.add(:PILLOLEDIGATTO,proc { |item,battler,scene|
     battler.type2 = norm
     changed = true
   end
+  if battler.type1 == battler.type2
+    battler.type2 = 0
+  end
   if changed
     scene.pbDisplay(_INTL("La natura oscura di {1} è stata repressa!",battler.pbThis))
   else
