@@ -723,6 +723,17 @@ def pbSurf
   return false
 end
 
+## CUSTOM
+def pbCanStartSurfing?
+  coords = $MapFactory.getFacingCoords($game_player.x,$game_player.y,$game_player.direction)
+  oldSurfing = $PokemonGlobal.surfing
+  $PokemonGlobal.surfing = true
+  ret = $game_player.passable?(coords[0],coords[1],0)
+  $PokemonGlobal.surfing = oldSurfing
+  return ret
+end
+# --------------
+
 def pbStartSurfing
   pbCancelVehicles
   $PokemonEncounters.clearStepCount
@@ -771,6 +782,7 @@ Events.onAction += proc { |_sender,_e|
   next if pbGetMetadata($game_map.map_id,MetadataBicycleAlways)
   next if !PBTerrain.isSurfable?(pbFacingTerrainTag)
   next if !$game_map.passable?($game_player.x,$game_player.y,$game_player.direction,$game_player)
+  next if !pbCanStartSurfing?
   pbSurf
 }
 
@@ -789,7 +801,8 @@ HiddenMoveHandlers::CanUseMove.add(:SURF,proc { |move,pkmn,showmsg|
     next false
   end
   if !PBTerrain.isSurfable?(pbFacingTerrainTag) ||
-     !$game_map.passable?($game_player.x,$game_player.y,$game_player.direction,$game_player)
+     !$game_map.passable?($game_player.x,$game_player.y,$game_player.direction,$game_player) || 
+     !pbCanStartSurfing?
     pbMessage(_INTL("No surfing here!")) if showmsg
     next false
   end

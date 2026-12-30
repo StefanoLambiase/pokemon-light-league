@@ -171,6 +171,7 @@ Bicycle = true
 Outdoor = true
 BicycleAlways = false
 ShowArea = true
+MapPosition = 0,13,14
 #-------------------------------
 [034]
 # Ice Cave
@@ -479,7 +480,7 @@ ShowArea = true
 # Pisik Town
 BattleBack = field
 Bicycle = true
-MapPosition = 0,17,8
+MapPosition = 0,17,5
 Outdoor = true
 ShowArea = true
 #-------------------------------
@@ -493,6 +494,7 @@ BattleBack = field
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,20,9
 #-------------------------------
 [105]
 # Grande Giardino
@@ -500,19 +502,23 @@ Bicycle = false
 Outdoor = true
 Environment = None
 ShowArea = true
+MapPosition = 0,19,9
 #-------------------------------
 [106]
 # Scogliera del nord
-BattleBack = grass
+BattleBack = field
 Bicycle = true
 Outdoor = true
 Environment = Grass
 ShowArea = true
+MapPosition = 0,20,9
 #-------------------------------
 [108]
 # Rajedi Town
+BattleBack = city
 Outdoor = true
 ShowArea = true
+MapPosition = 0,22,9
 #-------------------------------
 [112]
 # Pokémon Center di Rajedi
@@ -523,6 +529,7 @@ HealingSpot = 108,20,61
 BattleBack = field
 Outdoor = true
 ShowArea = true
+MapPosition = 0,24,9
 #-------------------------------
 [115]
 # Percorso 6
@@ -530,6 +537,7 @@ BattleBack = autumn
 Outdoor = true
 Environment = None
 ShowArea = true
+MapPosition = 0,24,5
 #-------------------------------
 [118]
 # Percorso 7
@@ -537,12 +545,14 @@ BattleBack = autumn
 Weather = Rain,100
 Outdoor = true
 ShowArea = true
+MapPosition = 0,26,4
 #-------------------------------
 [119]
 # Fundi Village
 Weather = Rain,100
 Outdoor = true
 ShowArea = true
+MapPosition = 0,26,3
 #-------------------------------
 [120]
 # Cimitero
@@ -550,6 +560,7 @@ BattleBack = autumn
 Weather = Rain,100
 Outdoor = true
 ShowArea = true
+MapPosition = 0,26,3
 #-------------------------------
 [123]
 # Pokémon Center di Fundi
@@ -571,8 +582,10 @@ HealingSpot = 79,29,51
 #-------------------------------
 [130]
 # Cascate della rinascita
+BattleBack = field
 Outdoor = true
 ShowArea = true
+MapPosition = 0,25,5
 #-------------------------------
 [150]
 # Università
@@ -581,6 +594,7 @@ Bicycle = true
 Outdoor = true
 Environment = Grass
 ShowArea = true
+MapPosition = 0,19,11
 #-------------------------------
 [156]
 # Pokémon Center dell'Università
@@ -597,9 +611,10 @@ ShowArea = true
 #-------------------------------
 [168]
 # Percorso 8
+BattleBack = forest
 SnapEdges = false
 Bicycle = true
-MapPosition = 0,11,6
+MapPosition = 0,17,13
 Outdoor = true
 Environment = Grass
 ShowArea = true
@@ -618,10 +633,12 @@ ShowArea = true
 #-------------------------------
 [171]
 # Campo Base
+BattleBack = rocky
 Bicycle = true
 Outdoor = true
 Environment = Rock
 ShowArea = true
+MapPosition = 0,17,16
 #-------------------------------
 [172]
 # Centro Medico del campo base
@@ -644,10 +661,12 @@ Outdoor = false
 #-------------------------------
 [181]
 # Monte Ani - Primo Pendio
+BattleBack = cave1
 Bicycle = true
 Outdoor = true
 Environment = Rock
 ShowArea = true
+MapPosition = 0,20,17
 #-------------------------------
 [182]
 # Monte Ani - Piano Intricato
@@ -658,6 +677,7 @@ DarkMap = true
 Outdoor = false
 Environment = Cave
 ShowArea = true
+MapPosition = 0,20,17
 #-------------------------------
 [183]
 # Monte Ani - Terzo Piano
@@ -670,6 +690,7 @@ Weather = Snow,100
 Bicycle = true
 Outdoor = true
 ShowArea = false
+MapPosition = 0,20,17
 #-------------------------------
 [185]
 # Sala del Cuore
@@ -706,6 +727,15 @@ BattleBack = snow
 Bicycle = false
 Outdoor = true
 ShowArea = true
+MapPosition = 0,20,15
+#-------------------------------
+[191]
+# Ponte crepuscolare
+BattleBack = city
+Bicycle = false
+Outdoor = true
+ShowArea = true
+MapPosition = 0,15,14
 #-------------------------------
 [193]
 # Covo criminale
@@ -720,6 +750,7 @@ Weather = Storm,100
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,5,2
 #-------------------------------
 [195]
 # Tana dei Draghi
@@ -729,6 +760,7 @@ Bicycle = false
 Outdoor = true
 WildBattleBGM = _wild_dragon_battle_ost.wav
 ShowArea = true
+MapPosition = 0,5,2
 #-------------------------------
 [196]
 # Vulcano dell'isola del Drago
@@ -736,6 +768,7 @@ BattleBack = rocky_eve
 Bicycle = true
 Outdoor = false
 ShowArea = false
+MapPosition = 0,5,2
 #-------------------------------
 [197]
 # Rovine nel Vulcano
@@ -749,7 +782,7 @@ ShowArea = false
 SnapEdges = true
 BattleBack = field
 Bicycle = true
-MapPosition = 0,5,12
+MapPosition = 0,11,9
 Outdoor = true
 ShowArea = true
 #-------------------------------
@@ -761,6 +794,7 @@ Weather = HeavyRain,100
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,11,9
 #-------------------------------
 [200]
 # Percorso 9
@@ -770,6 +804,7 @@ Weather = Sandstorm,100
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,11,9
 #-------------------------------
 [201]
 # Percorso 9
@@ -779,6 +814,7 @@ Weather = Snow,100
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,11,9
 #-------------------------------
 [202]
 # Sottopassaggio del Percorso 9
@@ -793,6 +829,7 @@ BattleBack = cave1
 Bicycle = true
 Outdoor = false
 ShowArea = true
+MapPosition = 0,9,9
 #-------------------------------
 [207]
 # Ponte Inngang
@@ -800,6 +837,7 @@ BattleBack = champion2
 Bicycle = false
 Outdoor = true
 ShowArea = true
+MapPosition = 0,8,9
 #-------------------------------
 [208]
 # Monte Sundlaug
@@ -808,6 +846,7 @@ Bicycle = true
 DarkMap = true
 Outdoor = false
 ShowArea = true
+MapPosition = 0,8,9
 #-------------------------------
 [209]
 # Mondo Distorto
@@ -816,13 +855,15 @@ Bicycle = false
 Outdoor = true
 WildBattleBGM = _giratinaBattle.mp3
 ShowArea = true
+MapPosition = 0,9,9
 #-------------------------------
 [210]
 # Lungomare
-BattleBack = grass
+BattleBack = city
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,4,9
 #-------------------------------
 [211]
 # Cieli di Rain'Bow
@@ -840,6 +881,7 @@ Bicycle = false
 Outdoor = true
 BicycleAlways = false
 ShowArea = true
+MapPosition = 0,9,18
 #-------------------------------
 [214]
 # Cima della Lega Tempesta
@@ -849,6 +891,7 @@ Bicycle = false
 Outdoor = true
 BicycleAlways = false
 ShowArea = false
+MapPosition = 0,9,18
 #-------------------------------
 [216]
 # Pergola Town
@@ -858,6 +901,7 @@ Bicycle = true
 Outdoor = true
 BicycleAlways = false
 ShowArea = true
+MapPosition = 0,4,13
 #-------------------------------
 [226]
 # Pokémon Center di Pergola Town
@@ -880,6 +924,7 @@ Bicycle = true
 Outdoor = true
 BicycleAlways = false
 ShowArea = true
+MapPosition = 0,6,15
 #-------------------------------
 [231]
 # Sotto l'Isola del Drago
@@ -888,13 +933,16 @@ Bicycle = false
 Outdoor = false
 Environment = Underwater
 ShowArea = false
+MapPosition = 0,5,2
 #-------------------------------
 [232]
 # Antro del Vulcano
+BattleBack = cave1
 DiveMap = 231
 Bicycle = true
 Outdoor = true
 ShowArea = true
+MapPosition = 0,5,2
 #-------------------------------
 [233]
 # Nave Naufragata

@@ -3821,8 +3821,9 @@ class PokeBattle_Move_FFE < PokeBattle_Move
       newPkmn = @battle.pbGetReplacementPokemonIndex(b.index,true)   # Random
       next if newPkmn<0
       @battle.scene.pbAnimation(getConst(PBMoves,:DETECT),user,targets[0])
+      oldName = b.pbThis
       @battle.pbRecallAndReplace(b.index, newPkmn, true)
-      @battle.pbDisplay(_INTL("{1} viene teletrasportato via da Palkia!",b.pbThis))
+      @battle.pbDisplay(_INTL("{1} viene teletrasportato via da Palkia!",oldName))
       @battle.pbClearChoice(b.index)   # Replacement Pokémon does nothing this round
       switchedBattlers.push(b.index)
       roarSwitched.push(b.index)
