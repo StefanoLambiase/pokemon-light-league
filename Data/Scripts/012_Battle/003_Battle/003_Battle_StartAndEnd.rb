@@ -515,6 +515,11 @@ class PokeBattle_Battle
       next if !b
       pbCancelChoice(b.index)   # Restore unused items to Bag
       BattleHandlers.triggerAbilityOnSwitchOut(b.ability,b,true) if b.abilityActive?
+      # Checks if it's de-evolved
+      if b.effects[PBEffects::DeEvolve]
+        pkmn = b.effects[PBEffects::DeEvolve]
+        pkmn.hp = [b.hp,pkmn.totalhp].min
+      end
     end
     pbParty(0).each_with_index do |pkmn,i|
       next if !pkmn

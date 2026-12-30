@@ -650,13 +650,13 @@
 # CUSTOM ITEMS
 #--------------------------------
 634,PILLOLEDIGATTO,Pillole di Gatto,Pillole di Gatto,2,0,"Un medicinale usato da Gatto per contenere l'oscurità che lo possiede.",0,3,0,
-635,DARKSANDBALL,Dark Sandball,Dark Sandball,3,0,"Una Pokéball formidabile. È concepita per rafforzare al massimo il pokèmon catturato.",0,4,4,
+635,DARKSANDBALL,Dark Sandball,Dark Sandball,3,0,"Una Pokéball formidabile. È concepita per rafforzare al massimo il pokémon catturato.",0,4,4,
 #--------------------------------
 636,PIASTRINA,Piastrina,Piastrine,1,0,"Simboleggia una vittoria nella competizione della lega della Luce. È una valuta per un certo negozio",0,0,0,
 637,PIASTRINAGOLD,Piastrina Gold,Piastrine Gold,8,0,"Simboleggia il raggiungimento di un grande obiettivo. 7 concedono l'accesso alla Lega.",0,0,0,
 #--------------------------------
 638,CROMOCOMETA,Cromocometa,Cromocomete,1,100000,"Frammento di una rarissima cometa. Usarla su un pokémon lo rende cromatico",1,0,0,
-639,TESSERACOMPETIZIONE,Tessera Competizione, Tessera Competizione,8,0,"È una documento di riconoscimento per tutti i partecipanti alla competizione.",0,0,0,
+639,TESSERACOMPETIZIONE,Tessera Competizione, Tessera Competizione,8,0,"È un documento di riconoscimento per tutti i partecipanti alla competizione.",0,0,0,
 640,INVITOLEGA,Invito della Lega,Invito della Lega,8,0,"Solo gli allenatori più potenti del mondo ricevono questo invito.",0,0,0,
 641,MALWARESANDMAN,Malware Sandman,Malware Sandman,1,0,"Un malware programmato da Gatto. Manda in overclock un certo pokémon al costo della sua stabilità.",1,0,7,
 642,ZAMPADIKRICKETUNE,Zampa di Kricketune,Zampe di Kricketune,1,250,"Brandita dal pokémon giusto, lo evolve e diventa un'arma letale.",1,0,7,
@@ -668,21 +668,21 @@
 647,SUPERZINCO,Super-zinco,Super-zinco,2,100000,"Fornisce il massimo aumento della difesa speciale di un pokémon.",1,0,0,
 648,SUPERPSSU,PS-Max,PS-Max,2,100000,"Fornisce il massimo aumento degli HP di un pokémon.",1,0,0,
 #--------------------------------
-649,SPIRITOSALDO,Sprito Saldo,Sprito Saldo,1,0,"Uno spirito saldo e risoluto che ispira competitività in un certo pokémon.",1,0,7,
-650,SPIRITOARDENTE,Sprito Ardente,Sprito Ardente,1,0,"Uno spirito ardente accende la competitività di un certo pokémon.",1,0,7,
-651,SPIRITOTEMPESTOSO,Sprito Tempestoso,Sprito Tempestoso,1,0,"Uno spirito tempestoso scatena la competitività di un certo pokémon.",1,0,7,
+649,SPIRITOSALDO,Spirito Saldo,Spirito Saldo,1,0,"Uno spirito saldo e risoluto che ispira competitività in un certo pokémon.",1,0,7,
+650,SPIRITOARDENTE,Spirito Ardente,Spirito Ardente,1,0,"Uno spirito ardente accende la competitività di un certo pokémon.",1,0,7,
+651,SPIRITOTEMPESTOSO,Spirito Tempestoso,Spirito Tempestoso,1,0,"Uno spirito tempestoso scatena la competitività di un certo pokémon.",1,0,7,
 #--------------------------------
-652,STRANAPIETRA,Strana Pietra,Strana Pietra,8,0,"Una strana pietra caduta dal cielo. Emana una aura misteriosa.",0,0,0,
+652,STRANAPIETRA,Strana Pietra,Strana Pietra,8,0,"Una strana pietra caduta dal cielo. Emana un'aura misteriosa.",0,0,0,
 653,ADAMASFERA,Adamasfera,Adamasfera,8,0,"L'adamasfera di Dialga persa dal campione. Rievoca momenti del passato",0,0,0,
 654,EXPALL,Condividi Esperienza,Condividi Esperienza,8,0,"Permette di condividere l'esperienza in tutta la squadra.",2,6,0,
 655,EXPALLOFF,Condividi Esperienza,Condividi Esperienza,8,0,"Permette di condividere l'esperienza in tutta la squadra.",2,6,0,
 #--------------------------------
-656,ALASPENTA,Ala Spenta,Ala Spenta,8,0,"Un'ala appeartenuta al leggendario pokémon Ho-Oh. Ormai è priva del suo leggendario potere.",0,0,6,
-657,CORONAALIENA,Corona Aliena,Corona Aliena,8,0,"Una corona del signore degli alieni che un tempo cercò di invedere la regione. Attira degli spiriti.",0,0,6,
+656,ALASPENTA,Ala Spenta,Ala Spenta,8,0,"Un'ala appartenuta al leggendario pokémon Ho-Oh. Ormai è priva del suo leggendario potere.",0,0,6,
+657,CORONAALIENA,Corona Aliena,Corona Aliena,8,0,"Una corona del signore degli alieni che un tempo cercò di invadere la regione. Attira degli spiriti.",0,0,6,
 658,KITDASCALATORE,Kit da scalatore,Kit da scalatore,8,0,"Praticissimo kit per la costruzione di ponti e le scalate",0,0,0,
 659,OCCHIALIINFRAROSSI,Occhiali infrarossi,Occhiali infrarossi,8,0,"Consente di vedere al buio senza bisogno di accecarsi con Flash.",2,0,6,
 #--------------------------------
-660,SANDBALL,Sandball,Sandball,3,0,"Un esperimento fallito. È concepita per rafforzare al massimo il pokèmon catturato... ma non ci riesce",0,4,4,
+660,SANDBALL,Sandball,Sandball,3,0,"Un esperimento fallito. È concepita per rafforzare al massimo il pokémon catturato... ma non ci riesce",0,4,4,
 661,POKEBALLRAYQUAZA,Pokéball di Rayquaza,Pokéball di Rayquaza,8,0,"Una pokéball con Rayquaza prestata da un allenatore sconosciuto.",0,0,6,
 #--------------------------------
 662,GROUDONHELP,Groudon's help,Groudon's help,7,0,"Groudon usa terremoto per distrarre il nemico per un turno.",0,4,0,
@@ -690,9 +690,9 @@
 664,DIALGAHELP,Dialga's help,Dialga's helps,7,0,"Dialga riavvolge brevemente il tempo per concederti una seconda chance in caso di sconfitta.",0,0,0,
 665,PALKIAHELP,Palkia's help,Palkia's help,7,0,"Palkia crea una barriera che incrementa di molto le difese di un pokémon alleato.",0,3,0,
 #--------------------------------
-666,COMPENDIODIMEMORIE,Compendio di Memorie,Compendio di Memorie,8,0,"È una compendio di memorie del passato. Un esperto potrebbe saper interpretarlo.",0,0,0,
-667,GIORNALIDEPOCA,Giornali d'epoca,Giornali d'epoca,8,0,"È una mucchio di giornali del passato. Un esperto potrebbe saper interpretarli.",0,0,0,
-668,REGISTRIDEGLIINDICENTI,Registro degli Incidenti,Registro degli Incidenti,8,0,"È una registro contenente i una serie di incidenti del passato. Un esperto potrebbe saper interpretarli.",0,0,0,
+666,COMPENDIODIMEMORIE,Compendio di Memorie,Compendio di Memorie,8,0,"È un compendio di memorie del passato. Un esperto potrebbe saper interpretarlo.",0,0,0,
+667,GIORNALIDEPOCA,Giornali d'epoca,Giornali d'epoca,8,0,"È un mucchio di giornali del passato. Un esperto potrebbe saper interpretarli.",0,0,0,
+668,REGISTRIDEGLIINDICENTI,Registro degli Incidenti,Registro degli Incidenti,8,0,"È un registro contenente una serie di incidenti del passato. Un esperto potrebbe saper interpretarli.",0,0,0,
 669,PAPERDIRICERCA,Articoli Scientifici,Articoli Scientifici,8,0,"È una piccola pila di articoli scientifici di ricerca. Un esperto potrebbe saper interpretarli.",0,0,0,
 #--------------------------------
 670,DRAGONINITE,Dragoninite,Dragoninite,1,0,"Una delle misteriose Megapietre. Se la tiene Dragonite, in lotta può megaevolversi.",0,0,12,

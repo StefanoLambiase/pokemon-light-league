@@ -1665,7 +1665,7 @@ FormName = Dark Golem
 Type1 = DARK
 BaseStats = 80,120,130,45,55,65
 EffortPoints = 0,0,3,0,0,0
-Pokedex = Un Golem corrotto dal potere delle tenebre e dell'oscurità. Quando rotola lascia dietro di se una melma orrenda.
+Pokedex = Un Golem corrotto dal potere delle tenebre e dell'oscurità. Quando rotola lascia dietro di sé una melma orrenda.
 #-------------------------------
 [MACHAMP,1]
 FormName = Dark Machamp

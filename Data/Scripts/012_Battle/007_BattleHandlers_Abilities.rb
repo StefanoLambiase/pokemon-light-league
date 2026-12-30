@@ -2458,8 +2458,8 @@ BattleHandlers::EOREffectAbility.add(:SKYFALL,
     battle.pbCommonAnimation("_fireSkyfall",battler)
     battle.eachOtherSideBattler(battler.index) do |b|
       if b.effects[PBEffects::AirlockBarrier] > 0
-        battle.pbDisplay(_INTL("{1} è protetto dalla barriera di Rayqauza!",b.pbThis))
-        return
+        battle.pbDisplay(_INTL("{1} è protetto dalla barriera di Rayquaza!",b.pbThis))
+        next
       end
       if b.status != PBStatuses::BURN
         if b.pbCanBurn?(battler,PokeBattle_SceneConstants::USE_ABILITY_SPLASH)
@@ -2487,8 +2487,9 @@ BattleHandlers::MoveImmunityTargetAbility.add(:SKYFALL,
     battle.pbDisplay(_INTL("È difficile muoversi nell'aura elettrica di {1}!",target.pbThis(true)))
 
     if user.effects[PBEffects::AirlockBarrier] > 0
-      battle.pbDisplay(_INTL("{1} è protetto dalla barriera di Rayqauza!",user.pbThis))
-      return
+      battle.pbDisplay(_INTL("{1} è protetto dalla barriera di Rayquaza!",user.pbThis))
+      battle.pbHideAbilitySplash(target)
+      next false
     end
     if user.status != PBStatuses::PARALYSIS
       if user.pbCanParalyze?(user,PokeBattle_SceneConstants::USE_ABILITY_SPLASH)

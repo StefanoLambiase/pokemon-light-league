@@ -100,24 +100,24 @@ class Player_Quests
     end
     for i in 0...@active_quests.length
       if @active_quests[i].id == quest
-        pbMessage("You have already started this quest.")
+        pbMessage("Hai già iniziato questa missione.")
         return
       end
     end
     for i in 0...@completed_quests.length
       if @completed_quests[i].id == quest
-        pbMessage("You have already completed this quest.")
+        pbMessage("Hai già completato questa missione.")
         return
       end
     end
     for i in 0...@failed_quests.length
       if @failed_quests[i].id == quest
-        pbMessage("You have already failed this quest.")
+        pbMessage("Hai già fallito questa missione.")
         return
       end
     end
     @active_quests.push(Quest.new(quest,color,story))
-    pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>New quest discovered!</c2>\nCheck your quest log for more details!</ac>",QUEST_JINGLE))
+    pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>Nuova missione scoperta!</c2>\nTrovi i dettagli nel menu, in Quests!</ac>",QUEST_JINGLE))
   end
   
   def failQuest(quest,color,story)
@@ -127,13 +127,13 @@ class Player_Quests
     found = false
     for i in 0...@completed_quests.length
       if @completed_quests[i].id == quest
-        pbMessage("You have already completed this quest.")
+        pbMessage("Hai già completato questa missione.")
         return
       end
     end
     for i in 0...@failed_quests.length
       if @failed_quests[i].id == quest
-        pbMessage("You have already failed this quest.")
+        pbMessage("Hai già fallito questa missione.")
         return
       end
     end 
@@ -146,7 +146,7 @@ class Player_Quests
         @failed_quests.push(temp_quest)
         @active_quests.delete_at(i)
         found = true
-        pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>Quest failed!</c2>\nYour quest log has been updated!</ac>",QUEST_FAIL))
+        pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>Missione fallita!</c2>\nIl registro delle missioni è aggiornato!</ac>",QUEST_FAIL))
         break
       end
     end
@@ -163,13 +163,13 @@ class Player_Quests
     found = false
     for i in 0...@completed_quests.length
       if @completed_quests[i].id == quest
-        pbMessage("You have already completed this quest.")
+        pbMessage("Hai già completato questa missione.")
         return
       end
     end
     for i in 0...@failed_quests.length
       if @failed_quests[i].id == quest
-        pbMessage("You have already failed this quest.")
+        pbMessage("Hai già fallito questa missione.")
         return
       end
     end  
@@ -182,7 +182,7 @@ class Player_Quests
         @completed_quests.push(temp_quest)
         @active_quests.delete_at(i)
         found = true
-        pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>Quest completed!</c2>\nYour quest log has been updated!</ac>",QUEST_JINGLE))
+        pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>Missione completata!</c2>\nIl registro delle missioni è aggiornato!</ac>",QUEST_JINGLE))
         break
       end
     end
@@ -203,7 +203,7 @@ class Player_Quests
         @active_quests[i].color = color if color != nil
         @active_quests[i].new = true # Setting this back to true makes the "!" icon appear when the quest updates
         found = true
-        pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>New task added!</c2>\nYour quest log has been updated!</ac>",QUEST_JINGLE))
+        pbMessage(_INTL("\\se[{1}]<ac><c2=#{colorQuest("red")}>Nuovo obiettivo!</c2>\nIl registro delle missioni è aggiornato!</ac>",QUEST_JINGLE))
       end
       return if found
     end
@@ -867,7 +867,7 @@ module QuestModule
     :QuestGiver => "Fratello di Gaia",
     :Stage1 => "Trova Gaia al monte Ani.",
     :Location1 => "Monte Ani",
-    :QuestDescription => "Trova Gaia al Monte Ani e restituiscigli il suo strumento musicale.",
+    :QuestDescription => "Trova Gaia al Monte Ani e restituiscile il suo strumento musicale.",
     :RewardString => "nil"
   }
 
@@ -939,7 +939,7 @@ module QuestModule
     :Location4 => "Pokégear",
     :Stage5 => "Entra nel covo.",
     :Location5 => "Gangur Town",
-    :QuestDescription => "La malavita di Rain'Bow sta gestende un contrabbando di Pokémon. Trova il capo, P.P., ed informa Cuomo.",
+    :QuestDescription => "La malavita di Rain'Bow sta gestendo un contrabbando di Pokémon. Trova il capo, P.P., ed informa Cuomo.",
     :RewardString => "nil"
   }
 
@@ -1037,7 +1037,7 @@ module QuestModule
     :QuestGiver => "Allenatore Misterioso",
     :Stage1 => "Restituisci Rayquaza.",
     :Location1 => "???",
-    :QuestDescription => "Un allenatore misterioso di ha prestato il suo Rayquaza per risolvere un'emergenza. Trovalo e riportaglielo.",
+    :QuestDescription => "Un allenatore misterioso ti ha prestato il suo Rayquaza per risolvere un'emergenza. Trovalo e riportaglielo.",
     :RewardString => "nil"
   }
 

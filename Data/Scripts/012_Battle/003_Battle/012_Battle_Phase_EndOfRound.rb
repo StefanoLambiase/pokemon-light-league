@@ -86,6 +86,7 @@ class PokeBattle_Battle
       case curWeather
       when PBWeather::Sandstorm
         next if !b.takesSandstormDamage?
+        next if b.effects[PBEffects::AirlockBarrier] > 0
         pbDisplay(_INTL("{1} is buffeted by the sandstorm!",b.pbThis))
         @scene.pbDamageAnimation(b)
         b.pbReduceHP(b.totalhp/16,false)
@@ -93,6 +94,7 @@ class PokeBattle_Battle
         b.pbFaint if b.fainted?
       when PBWeather::Hail
         next if !b.takesHailDamage?
+        next if b.effects[PBEffects::AirlockBarrier] > 0
         pbDisplay(_INTL("{1} is buffeted by the hail!",b.pbThis))
         @scene.pbDamageAnimation(b)
         b.pbReduceHP(b.totalhp/16,false)
@@ -375,7 +377,7 @@ class PokeBattle_Battle
         if b.status == PBStatuses::POISON and b.pbIsAncestralKyogre?()
           dmg = b.totalhp/16
           b.pbContinueStatus { b.pbReduceHP(dmg,false) }
-          pbDisplay(_INTL("Il dio degli oceani subisce danni ridotti grazie alle sue dimensione gargantuesche.",b.pbThis))
+          pbDisplay(_INTL("Il dio degli oceani subisce danni ridotti grazie alle sue dimensioni gargantuesche.",b.pbThis))
         else
           b.pbContinueStatus { b.pbReduceHP(dmg,false) }
         end
@@ -523,7 +525,7 @@ class PokeBattle_Battle
       b.effects[PBEffects::AirlockBarrier] -= 1
       if b.effects[PBEffects::AirlockBarrier] == 0
         pbCommonAnimation("_rayquaza", b)
-        pbDisplay(_INTL("{1} non è più protetto dalla condizioni climatiche avverse!",b.pbThis))
+        pbDisplay(_INTL("{1} non è più protetto dalle condizioni climatiche avverse!",b.pbThis))
       end
     end
 

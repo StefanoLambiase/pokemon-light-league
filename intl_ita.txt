@@ -19279,8 +19279,8 @@ Sono pochissimi gli avvistamenti di questo pokémon, tutti circoscritti all'area
 Pare abbia costruito da solo la sua maschera con i resti dei pokémon che ha sconfitto. È un simbolo di orgoglio per questo pokémon.
 Pare abbia costruito da solo la sua maschera con i resti dei pokémon che ha sconfitto. È un simbolo di orgoglio per questo pokémon.
 812
-Le fiamme che avvolgono i suo arti sono caldissime e diventano tanto più ardenti, quanto più ardua è la sfida.
-Le fiamme che avvolgono i suo arti sono caldissime e diventano tanto più ardenti, quanto più ardua è la sfida.
+Le fiamme che avvolgono i suoi arti sono caldissime e diventano tanto più ardenti, quanto più ardua è la sfida.
+Le fiamme che avvolgono i suoi arti sono caldissime e diventano tanto più ardenti, quanto più ardua è la sfida.
 813
 I suoi movimenti in acqua sono rapidissimi. Si dice che durante una sfida si sentano, smorzate dall'acqua, le sue grida di battaglia.
 I suoi movimenti in acqua sono rapidissimi. Si dice che durante una sfida si sentano, smorzate dall'acqua, le sue grida di battaglia.
@@ -19303,8 +19303,8 @@ Un pokémon non ancora nato. Si può tornare in questo stato solo per colpa di D
 Risultato del potere del pokémon leggendario Ho-oh usato per riportare in vita uno Shedinja. Ha un potere simile a quello di un Dio.
 Risultato del potere del pokémon leggendario Ho-oh usato per riportare in vita uno Shedinja. Ha un potere simile a quello di un Dio.
 820
-Ha usato rafforzatore così tante volte che è diventato di tipo Acciaio. È indubbiamente il dio del Metapod.
-Ha usato rafforzatore così tante volte che è diventato di tipo Acciaio. È indubbiamente il dio del Metapod.
+Ha usato rafforzatore così tante volte che è diventato di tipo Acciaio. È indubbiamente il dio dei Metapod.
+Ha usato rafforzatore così tante volte che è diventato di tipo Acciaio. È indubbiamente il dio dei Metapod.
 [4]
 201
 A
@@ -21649,8 +21649,8 @@ All stat changes affecting the target turn topsy-turvy and become the opposite o
 The user torments and enrages the foe, making it incapable of using the same move twice in a row.
 The user torments and enrages the foe, making it incapable of using the same move twice in a row.
 65
-The user blasts the target with power that distorts even time. The user must rest on the next turn.
-The user blasts the target with power that distorts even time. The user must rest on the next turn.
+The user distorts time to turn the target into its previous stage. The user must rest on the next turn.
+The user distorts time to turn the target into its previous stage. The user must rest on the next turn.
 66
 Comets are summoned down from the sky. The attack's recoil harshly reduces the user's Sp. Atk stat.
 Comets are summoned down from the sky. The attack's recoil harshly reduces the user's Sp. Atk stat.
@@ -21667,8 +21667,8 @@ If the target has already moved this turn, the effect of its Ability is negated.
 The user tackles the foe while exhibiting overwhelming menace. It may also make the target flinch.
 The user tackles the foe while exhibiting overwhelming menace. It may also make the target flinch.
 71
-The user tears the target along with the space around it. Critical hits land more easily.
-The user tears the target along with the space around it. Critical hits land more easily.
+The user warps the target away and hits the Pokémon that replaces it. Critical hits land more easily.
+The user warps the target away and hits the Pokémon that replaces it. Critical hits land more easily.
 72
 The user uses its body like a hammer to attack the target and inflict damage.
 The user uses its body like a hammer to attack the target and inflict damage.
@@ -25430,14 +25430,14 @@ Super-zinco
 PS-Max
 PS-Max
 649
-Sprito Saldo
-Sprito Saldo
+Spirito Saldo
+Spirito Saldo
 650
-Sprito Ardente
-Sprito Ardente
+Spirito Ardente
+Spirito Ardente
 651
-Sprito Tempestoso
-Sprito Tempestoso
+Spirito Tempestoso
+Spirito Tempestoso
 652
 Strana Pietra
 Strana Pietra
@@ -27426,14 +27426,14 @@ Super-zinco
 PS-Max
 PS-Max
 649
-Sprito Saldo
-Sprito Saldo
+Spirito Saldo
+Spirito Saldo
 650
-Sprito Ardente
-Sprito Ardente
+Spirito Ardente
+Spirito Ardente
 651
-Sprito Tempestoso
-Sprito Tempestoso
+Spirito Tempestoso
+Spirito Tempestoso
 652
 Strana Pietra
 Strana Pietra
@@ -29380,8 +29380,8 @@ This ring contains an untold power that somehow enables Pokémon carrying Mega S
 Un medicinale usato da Gatto per contenere l'oscurità che lo possiede.
 Un medicinale usato da Gatto per contenere l'oscurità che lo possiede.
 635
-Una Pokéball formidabile. È concepita per rafforzare al massimo il pokèmon catturato.
-Una Pokéball formidabile. È concepita per rafforzare al massimo il pokèmon catturato.
+Una Pokéball formidabile. È concepita per rafforzare al massimo il pokémon catturato.
+Una Pokéball formidabile. È concepita per rafforzare al massimo il pokémon catturato.
 636
 Simboleggia una vittoria nella competizione della lega della Luce. È una valuta per un certo negozio
 Simboleggia una vittoria nella competizione della lega della Luce. È una valuta per un certo negozio
@@ -29392,8 +29392,8 @@ Simboleggia il raggiungimento di un grande obiettivo. 7 concedono l'accesso alla
 Frammento di una rarissima cometa. Usarla su un pokémon lo rende cromatico
 Frammento di una rarissima cometa. Usarla su un pokémon lo rende cromatico
 639
-È una documento di riconoscimento per tutti i partecipanti alla competizione.
-È una documento di riconoscimento per tutti i partecipanti alla competizione.
+È un documento di riconoscimento per tutti i partecipanti alla competizione.
+È un documento di riconoscimento per tutti i partecipanti alla competizione.
 640
 Solo gli allenatori più potenti del mondo ricevono questo invito.
 Solo gli allenatori più potenti del mondo ricevono questo invito.
@@ -29431,8 +29431,8 @@ Uno spirito ardente accende la competitività di un certo pokémon.
 Uno spirito tempestoso scatena la competitività di un certo pokémon.
 Uno spirito tempestoso scatena la competitività di un certo pokémon.
 652
-Una strana pietra caduta dal cielo. Emana una aura misteriosa.
-Una strana pietra caduta dal cielo. Emana una aura misteriosa.
+Una strana pietra caduta dal cielo. Emana un'aura misteriosa.
+Una strana pietra caduta dal cielo. Emana un'aura misteriosa.
 653
 L'adamasfera di Dialga persa dal campione. Rievoca momenti del passato
 L'adamasfera di Dialga persa dal campione. Rievoca momenti del passato
@@ -29443,11 +29443,11 @@ Permette di condividere l'esperienza in tutta la squadra.
 Permette di condividere l'esperienza in tutta la squadra.
 Permette di condividere l'esperienza in tutta la squadra.
 656
-Un'ala appeartenuta al leggendario pokémon Ho-Oh. Ormai è priva del suo leggendario potere.
-Un'ala appeartenuta al leggendario pokémon Ho-Oh. Ormai è priva del suo leggendario potere.
+Un'ala appartenuta al leggendario pokémon Ho-Oh. Ormai è priva del suo leggendario potere.
+Un'ala appartenuta al leggendario pokémon Ho-Oh. Ormai è priva del suo leggendario potere.
 657
-Una corona del signore degli alieni che un tempo cercò di invedere la regione. Attira degli spiriti.
-Una corona del signore degli alieni che un tempo cercò di invedere la regione. Attira degli spiriti.
+Una corona del signore degli alieni che un tempo cercò di invadere la regione. Attira degli spiriti.
+Una corona del signore degli alieni che un tempo cercò di invadere la regione. Attira degli spiriti.
 658
 Praticissimo kit per la costruzione di ponti e le scalate
 Praticissimo kit per la costruzione di ponti e le scalate
@@ -29455,8 +29455,8 @@ Praticissimo kit per la costruzione di ponti e le scalate
 Consente di vedere al buio senza bisogno di accecarsi con Flash.
 Consente di vedere al buio senza bisogno di accecarsi con Flash.
 660
-Un esperimento fallito. È concepita per rafforzare al massimo il pokèmon catturato... ma non ci riesce
-Un esperimento fallito. È concepita per rafforzare al massimo il pokèmon catturato... ma non ci riesce
+Un esperimento fallito. È concepita per rafforzare al massimo il pokémon catturato... ma non ci riesce
+Un esperimento fallito. È concepita per rafforzare al massimo il pokémon catturato... ma non ci riesce
 661
 Una pokéball con Rayquaza prestata da un allenatore sconosciuto.
 Una pokéball con Rayquaza prestata da un allenatore sconosciuto.

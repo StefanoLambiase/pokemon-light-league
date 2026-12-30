@@ -320,7 +320,10 @@ def pbNPCTrade
   price = 2500
 
   # Check the player has the money
-  return if $Trainer.money < price
+  if $Trainer.money < price
+    pbMessage(_INTL("Eh, caro mio, ma con meno di {1}$ non si recita! Torna quando avrai i soldi.", price))
+    return
+  end
 
   # Init if the variable is empty
   if !$game_variables[varID].is_a?(PokeBattle_Pokemon)
@@ -621,7 +624,7 @@ def pbChooseSpeciesOrdered(default=1, rarity=1)
     getConst(PBSpecies,:GALLADE),
     getConst(PBSpecies,:MAGMORTAR),
     getConst(PBSpecies,:LUCARIO),
-    getConst(PBSpecies,:HYDREGON),
+    getConst(PBSpecies,:HYDREIGON),
     getConst(PBSpecies,:VOLCARONA),
     getConst(PBSpecies,:BRAVIARY)
     ]
@@ -633,7 +636,7 @@ def pbChooseSpeciesOrdered(default=1, rarity=1)
   list = rarity_2 if rarity == 2
   list = rarity_3 if rarity == 3
 
-  list = list.sort_by { rand }
+  list = list.shuffle
   list = list[0..2]
 
   list.each do |i|
