@@ -1482,34 +1482,31 @@ end
 # Daily TM
 # =========================
 DAILY_TMS = [
-  :TM01, :TM03, :TM06, :TM07, :TM08, :TM09,
-  :TM11, :TM12, :TM14, :TM15, :TM16, :TM18,
-  :TM19, :TM20, :TM21, :TM22, :TM23, :TM24,
-  :TM25, :TM28, :TM32, :TM33, :TM34, :TM37,
-  :TM39, :TM40, :TM41, :TM42, :TM43, :TM44,
-  :TM46, :TM47, :TM48, :TM49, :TM51, :TM52,
-  :TM54, :TM56, :TM57, :TM58, :TM59, :TM60,
-  :TM62, :TM63, :TM66, :TM67, :TM68, :TM69,
-  :TM70, :TM71, :TM72, :TM73, :TM74, :TM76,
-  :TM77, :TM78, :TM79, :TM80, :TM81, :TM83,
-  :TM85, :TM86, :TM87, :TM88, :TM90, :TM91,
-  :TM93, :TM94, :TM96, :TM97, :TM98, :TM99,
-  :TM100
+  :TM01, :TM03, :TM08, :TM09, :TM14, :TM15,
+  :TM16, :TM20, :TM21, :TM22, :TM23, :TM25,
+  :TM28, :TM32, :TM33, :TM34, :TM39, :TM41,
+  :TM42, :TM43, :TM44, :TM46, :TM47, :TM48,
+  :TM49, :TM51, :TM52, :TM54, :TM56, :TM57,
+  :TM58, :TM59, :TM60, :TM62, :TM63, :TM66,
+  :TM67, :TM68, :TM69, :TM70, :TM72, :TM73,
+  :TM74, :TM76, :TM77, :TM78, :TM79, :TM83,
+  :TM85, :TM87, :TM88, :TM90, :TM93, :TM94,
+  :TM96, :TM98, :TM100
 ]
 
-def pbDailyTMShop(interpreter)
+def pbDailyTMShop
   price = 5000
   now = pbGetTimeNow
   today = now.year * 1000 + now.yday
 
   # Controllo acquisto giornaliero
-  if interpreter.getVariable == today
+  if $game_variables[53] == today
     pbMessage("Hai già acquistato una TM oggi. Torna domani!")
     return false
   end
 
-  # Campionamento della MT
-  offset = (now.yday * 31) % DAILY_TMS.length
+  # Rotazione deterministica
+  offset = (now.yday * 101) % DAILY_TMS.length
   item = nil
 
   DAILY_TMS.length.times do |i|
@@ -1529,6 +1526,8 @@ def pbDailyTMShop(interpreter)
   end
 
   name = PBItems.getName(item)
+  move = PBMoves.getName(pbGetMachine(item))
+  name = "#{name} (#{move})"
 
   return false unless pbConfirmMessage(
     "Vuoi acquistare #{name} per #{price}$?"
@@ -1544,7 +1543,7 @@ def pbDailyTMShop(interpreter)
   $Trainer.money -= price
 
   # Registrazione dell'acquisto giornaliero
-  interpreter.setVariable(today)
+  $game_variables[53] = today
 
   return true
 end
